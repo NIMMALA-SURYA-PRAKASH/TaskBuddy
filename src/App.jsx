@@ -33,7 +33,7 @@ export default function App() {
   return(
     <div className="App">
       <header>
-      <h1 className="title">Task Focus</h1>
+      <h1 className="title">TaskBuddy</h1>
       <p className="tagline">Our friendly TaskManager</p>
       </header>
       <Taskform addTask = {addTask}/>
